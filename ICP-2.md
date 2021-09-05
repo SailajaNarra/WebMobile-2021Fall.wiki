@@ -34,7 +34,9 @@ Output of Video tag:
 ### Output page:
 
 ![Output1-1](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Output1-1.PNG)
+
 ![Output1-2](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Output1-2.PNG)
+
 ![Output 1-3](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Output%201-3.PNG)
 
 
