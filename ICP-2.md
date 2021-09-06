@@ -15,6 +15,10 @@ Added Div and Span elements to the HTML code.
 
 ![Div and Span elements](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Div%20and%20Span%20elements.PNG)
 
+### Block and inline elements
+
+![](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/blockAndInline.PNG)
+
 ### Clickable Image:
 Added a Google logo and if we click on the image, a new Google Home page will be opened.
 
