@@ -40,7 +40,7 @@ Output of Video tag:
 ![Output - 3](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Video%20tag%20output.PNG)
 
 
-## CSS Task:
+## Task 2:
 Added notifications icon and image in the corner of the page.
 
 ![Notification icon and image](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Google%20Home%20page.PNG)
