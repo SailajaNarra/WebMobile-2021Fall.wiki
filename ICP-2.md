@@ -1,4 +1,4 @@
-## HTML Task
+## ## HTML Task
 Created a HTML document named "index.html".
 ### Headings and Paragraphs:
 Added header texts h1-h6 and paragraph text.
@@ -56,3 +56,18 @@ Output of the task:
 
 ![Google page output](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Output-2.PNG)
 
+## Task 3 - Color Grid:
+HTML:
+Created parent container. A child div is created for 3X3 grid.
+
+![Color Grid HTML](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Color%20Grid%20Html.PNG)
+
+CSS:
+Grid is created with three rows and columns with 75px height and grid gap 5px.
+
+![Color Grid Css](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Color%20Grid%20Css.PNG)
+
+Output:
+3X3 grid is created with 9 different colors.
+
+![Color Grid Output](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Color%20Grid%20Output.PNG)
