@@ -1,4 +1,4 @@
-## ## HTML Task
+## ## Task 1
 Created a HTML document named "index.html".
 ### Headings and Paragraphs:
 Added header texts h1-h6 and paragraph text.
