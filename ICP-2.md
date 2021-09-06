@@ -32,7 +32,9 @@ Output of clickable image:
 Added a YouTube video link using video tag 
 
 ![Video tag](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Video%20tag.PNG)
+
 Output of Video tag:
+
 ![Video tag output](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Video%20tag%20output.PNG)
 
 ### Output page:
