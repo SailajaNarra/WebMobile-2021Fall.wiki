@@ -77,3 +77,5 @@ Output:
 3X3 grid is created with 9 different colors.
 
 ![Color Grid Output](https://github.com/SailajaNarra/WebMobile-2021Fall/blob/master/2021Fall-Web/Web_Lesson2/Documentation/ICP-2%20Snips/Color%20Grid%20Output.PNG)
+
+Video link: [ICP2](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=204e73ea-e8ae-4b97-a17f-ad9b002d1573)
